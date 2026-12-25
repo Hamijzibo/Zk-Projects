@@ -3,6 +3,10 @@
 //  Muda só o que está entre aspas. O que ficar vazio ("") não aparece no site.
 // ============================================================
 window.ZK = {
+  // Manutenção: põe true para mostrar o aviso de manutenção em todas as páginas.
+  // Para veres o site na mesma durante a manutenção, junta ?preview ao endereço (ex.: zkmoddashboard.com/?preview).
+  maintenance: false,
+
   // Bot de moderação
   botInvite: "https://discord.com/oauth2/authorize?client_id=1585658337364803646&permissions=8&scope=bot+applications.commands",
   botDashboard: "https://painel.zkmoddashboard.com",

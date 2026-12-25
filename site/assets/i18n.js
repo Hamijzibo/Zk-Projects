@@ -6,6 +6,7 @@
 window.ZK_TEXT = {
 pt: {
   "lang.name": "Português",
+  "maint.h": "Em manutenção", "maint.p": "Estamos a melhorar o site. Volta daqui a pouco. O bot e o dashboard continuam a funcionar.",
   "nav.store": "Loja", "scripts.store": "Abrir a loja",
   "nav.bot": "Bot de moderação", "nav.scripts": "Scripts RedM", "nav.roadmap": "Roadmap", "nav.support": "Apoiar", "nav.menu": "Menu",
   "foot.about": "Bots de Discord grátis e scripts para servidores RedM, feitos por uma equipa pequena.",
@@ -110,6 +111,7 @@ pt: {
 
 en: {
   "lang.name": "English",
+  "maint.h": "Under maintenance", "maint.p": "We're improving the site. Please check back soon. The bot and the dashboard keep working.",
   "nav.store": "Store", "scripts.store": "Open the store",
   "nav.bot": "Moderation bot", "nav.scripts": "RedM scripts", "nav.roadmap": "Roadmap", "nav.support": "Support us", "nav.menu": "Menu",
   "foot.about": "Free Discord bots and scripts for RedM servers, made by a small team.",
@@ -215,6 +217,7 @@ en: {
 
 fr: {
   "lang.name": "Français",
+  "maint.h": "En maintenance", "maint.p": "Nous améliorons le site. Revenez un peu plus tard. Le bot et le tableau de bord fonctionnent toujours.",
   "nav.store": "Boutique", "scripts.store": "Ouvrir la boutique",
   "nav.bot": "Bot de modération", "nav.scripts": "Scripts RedM", "nav.roadmap": "Feuille de route", "nav.support": "Nous soutenir", "nav.menu": "Menu",
   "foot.about": "Des bots Discord gratuits et des scripts pour serveurs RedM, faits par une petite équipe.",
@@ -320,6 +323,7 @@ fr: {
 
 es: {
   "lang.name": "Español",
+  "maint.h": "En mantenimiento", "maint.p": "Estamos mejorando la web. Vuelve dentro de poco. El bot y el panel siguen funcionando.",
   "nav.store": "Tienda", "scripts.store": "Abrir la tienda",
   "nav.bot": "Bot de moderación", "nav.scripts": "Scripts de RedM", "nav.roadmap": "Hoja de ruta", "nav.support": "Apóyanos", "nav.menu": "Menú",
   "foot.about": "Bots de Discord gratuitos y scripts para servidores de RedM, hechos por un equipo pequeño.",
@@ -425,6 +429,7 @@ es: {
 
 de: {
   "lang.name": "Deutsch",
+  "maint.h": "Wartungsarbeiten", "maint.p": "Wir verbessern die Website. Schau bald wieder vorbei. Bot und Dashboard laufen weiter.",
   "nav.store": "Shop", "scripts.store": "Shop öffnen",
   "nav.bot": "Moderations-Bot", "nav.scripts": "RedM-Skripte", "nav.roadmap": "Roadmap", "nav.support": "Unterstützen", "nav.menu": "Menü",
   "foot.about": "Kostenlose Discord-Bots und Skripte für RedM-Server, gemacht von einem kleinen Team.",
