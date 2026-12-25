@@ -23,7 +23,7 @@
 <ul>
 <li><strong>Quando entras no dashboard:</strong> o teu ID, nome e avatar do Discord e a lista dos teus servidores, recebidos do Discord quando autorizas o login. Servem para mostrar os servidores que podes gerir. A sessão fica só na memória do servidor e termina quando sais, quando o bot reinicia ou ao fim de 12 horas.</li>
 <li><strong>Nos servidores onde o bot está:</strong> IDs de membros, canais e cargos; avisos, casos de moderação e notas da staff; níveis, sorteios e sugestões; e as definições que a staff de cada servidor escolhe.</li>
-<li><strong>Tickets:</strong> se a staff do servidor o ativar, a conversa de um ticket é guardada como transcrição quando o ticket fecha.</li>
+<li><strong>Tickets:</strong> quando um ticket fecha, a conversa é guardada como transcrição, exceto se a staff do servidor o desligar. Os anexos não são descarregados.</li>
 <li><strong>Backups do servidor:</strong> se a staff usar o comando de backup, guardamos a estrutura do servidor (nomes de canais, categorias, cargos e permissões), sem mensagens.</li>
 <li><strong>Chaves de integrações:</strong> se um servidor ligar uma integração (por exemplo, o Tebex), a chave fica guardada no nosso servidor e nunca é mostrada no browser.</li>
 </ul>
@@ -32,15 +32,25 @@
 <p>Só para o bot e o dashboard funcionarem: moderar, mostrar o histórico à staff, gerir tickets e guardar as definições de cada servidor. Não vendemos dados, não os usamos para publicidade e não os partilhamos com terceiros, exceto os fornecedores necessários para o serviço funcionar (indicados abaixo).</p>
 <h2>Durante quanto tempo</h2>
 <ul>
-<li>Casos de moderação: <strong>365 dias</strong> por defeito.</li>
-<li>Transcrições de tickets: <strong>30 dias</strong> por defeito, ou nenhum se a staff escolher não as guardar.</li>
+<li>Casos de moderação: <strong>30 dias</strong> por defeito, no máximo 365.</li>
+<li>Transcrições de tickets: <strong>7 dias</strong> por defeito, no máximo 90, ou nenhum se a staff escolher não as guardar.</li>
 <li>A staff de cada servidor pode mudar estes prazos na página Dados do dashboard e pode apagar os dados de membros que saem do servidor.</li>
-<li>Se o bot for removido de um servidor, os dados desse servidor podem ser apagados a pedido.</li>
+<li>Avisos: <strong>30 dias</strong> por defeito.</li>
+<li>Sorteios: 30 dias depois de acabarem. Sugestões já decididas e avaliações: o mesmo prazo dos casos.</li>
+<li>Níveis: por defeito, até a pessoa sair do servidor.</li>
+<li>Compras do Tebex verificadas (ID da transação e ID do Discord): até serem apagadas a pedido ou o bot sair do servidor, para a mesma compra não ser usada duas vezes.</li>
+<li>Se o bot for removido de um servidor, os dados desse servidor são apagados ao fim de <strong>30 dias</strong>, ou antes, a pedido.</li>
 </ul>
 <h2>Onde ficam os dados</h2>
-<p>Num servidor nosso na Europa (Portugal). O acesso ao dashboard passa pela Cloudflare, que protege e encaminha as ligações. O login é feito pelo Discord, com as regras de privacidade do próprio Discord.</p>
+<p>Num servidor virtual (VPS) alugado à empresa de alojamento WAAC e gerido por nós, encriptados no disco. O acesso ao dashboard passa pela Cloudflare, que protege e encaminha as ligações. O login é feito pelo Discord, com as regras de privacidade do próprio Discord.</p>
+<h2>Segurança</h2>
+<p>Os dados do bot são guardados encriptados (AES-256), separados por servidor, e apagados automaticamente no fim dos prazos. O acesso ao dashboard é verificado em cada pedido. Nenhum sistema é totalmente seguro: se houver uma falha que afete os teus dados, cumprimos os deveres de aviso previstos na lei.</p>
+<h2>O que fica no Discord</h2>
+<p>Se a staff ligar os registos, o bot publica em canais desse servidor, ou noutros que a staff escolha por webhook, informações como mensagens apagadas ou editadas, entradas, saídas e ações de moderação. Essas publicações ficam no Discord, sob o controlo da staff, e não no nosso servidor.</p>
+<h2>Cookies e armazenamento no browser</h2>
+<p>O dashboard usa só os cookies necessários para o login. O site e o dashboard guardam no teu browser a língua que escolheste. Não usamos cookies de publicidade nem de análise.</p>
 <h2>Os teus direitos</h2>
-<p>Podes pedir para ver, corrigir ou apagar os dados que temos sobre ti. Se estás na União Europeia, estes direitos são garantidos pelo RGPD. A staff de qualquer servidor também pode apagar os teus dados desse servidor com a opção "Esquecer membro" do dashboard. Para pedidos, usa o contacto abaixo.</p>
+<p>Podes pedir para ver, corrigir ou apagar os dados que temos sobre ti. Se estás na União Europeia, estes direitos são garantidos pelo RGPD. A staff de qualquer servidor também pode apagar os teus dados desse servidor com a opção "Esquecer membro" do dashboard. Para pedidos, usa o contacto abaixo. Também podes apresentar queixa à autoridade de proteção de dados do teu país (em Portugal, a CNPD).</p>
 <h2>Menores</h2>
 <p>O bot segue as regras do Discord, que só permite contas a partir dos 13 anos (ou da idade mínima do teu país).</p>
 <h2>Alterações</h2>
@@ -52,7 +62,7 @@
 <ul>
 <li><strong>When you sign in to the dashboard:</strong> your Discord ID, name and avatar, and your list of servers, which Discord sends when you authorize the login. We use them to show the servers you can manage. The session lives only in the server's memory and ends when you log out, when the bot restarts, or after 12 hours.</li>
 <li><strong>In servers where the bot is:</strong> member, channel and role IDs; warnings, moderation cases and staff notes; levels, giveaways and suggestions; and the settings each server's staff chooses.</li>
-<li><strong>Tickets:</strong> if a server's staff turns it on, a ticket's conversation is saved as a transcript when the ticket closes.</li>
+<li><strong>Tickets:</strong> when a ticket closes, its conversation is saved as a transcript, unless the server's staff turns this off. Attachments are not downloaded.</li>
 <li><strong>Server backups:</strong> if staff use the backup command, we store the server's structure (channel, category and role names and permissions), without messages.</li>
 <li><strong>Integration keys:</strong> if a server connects an integration (for example Tebex), its key is stored on our server and is never shown in the browser.</li>
 </ul>
@@ -61,15 +71,25 @@
 <p>Only to make the bot and the dashboard work: moderating, showing staff the history, managing tickets and saving each server's settings. We don't sell data, use it for advertising or share it with third parties, except the providers needed to run the service (listed below).</p>
 <h2>How long we keep it</h2>
 <ul>
-<li>Moderation cases: <strong>365 days</strong> by default.</li>
-<li>Ticket transcripts: <strong>30 days</strong> by default, or not at all if staff choose not to keep them.</li>
+<li>Moderation cases: <strong>30 days</strong> by default, 365 at most.</li>
+<li>Ticket transcripts: <strong>7 days</strong> by default, 90 at most, or not at all if staff choose not to keep them.</li>
 <li>Each server's staff can change these periods on the dashboard's Data page and can erase the data of members who leave the server.</li>
-<li>If the bot is removed from a server, that server's data can be deleted on request.</li>
+<li>Warnings: <strong>30 days</strong> by default.</li>
+<li>Giveaways: 30 days after they end. Decided suggestions and ratings: the same period as cases.</li>
+<li>Levels: by default, until the person leaves the server.</li>
+<li>Verified Tebex purchases (transaction ID and Discord ID): until deleted on request or the bot leaves the server, so the same purchase is not used twice.</li>
+<li>If the bot is removed from a server, that server's data is deleted after <strong>30 days</strong>, or sooner on request.</li>
 </ul>
 <h2>Where the data is kept</h2>
-<p>On our own server in Europe (Portugal). Access to the dashboard goes through Cloudflare, which protects and routes connections. Sign-in is handled by Discord, under Discord's own privacy rules.</p>
+<p>On a virtual server (VPS) rented from the hosting company WAAC and managed by us, encrypted on disk. Access to the dashboard goes through Cloudflare, which protects and routes connections. Sign-in is handled by Discord, under Discord's own privacy rules.</p>
+<h2>Security</h2>
+<p>The bot's data is stored encrypted (AES-256), kept separate for each server, and deleted automatically when its period ends. Access to the dashboard is checked on every request. No system is completely secure: if a breach affects your data, we will meet the notification duties set by law.</p>
+<h2>What stays on Discord</h2>
+<p>If staff turn on logs, the bot posts information such as deleted or edited messages, joins, leaves and moderation actions in that server's channels, or in others staff choose through a webhook. Those posts stay on Discord, under the staff's control, not on our server.</p>
+<h2>Cookies and browser storage</h2>
+<p>The dashboard only uses the cookies needed to sign in. The website and the dashboard save the language you chose in your browser. We use no advertising or analytics cookies.</p>
 <h2>Your rights</h2>
-<p>You can ask to see, correct or delete the data we hold about you. If you are in the European Union, these rights are guaranteed by the GDPR. Any server's staff can also erase your data from that server with the dashboard's "Forget member" option. For requests, use the contact below.</p>
+<p>You can ask to see, correct or delete the data we hold about you. If you are in the European Union, these rights are guaranteed by the GDPR. Any server's staff can also erase your data from that server with the dashboard's "Forget member" option. For requests, use the contact below. You can also complain to your country's data protection authority (in Portugal, the CNPD).</p>
 <h2>Children</h2>
 <p>The bot follows Discord's rules, which only allow accounts from age 13 (or the minimum age in your country).</p>
 <h2>Changes</h2>
@@ -81,7 +101,7 @@
 <ul>
 <li><strong>Quand vous vous connectez au tableau de bord :</strong> votre ID, votre nom et votre avatar Discord, ainsi que la liste de vos serveurs, transmis par Discord lorsque vous autorisez la connexion. Ils servent à afficher les serveurs que vous pouvez gérer. La session reste uniquement dans la mémoire du serveur et prend fin quand vous vous déconnectez, quand le bot redémarre ou au bout de 12 heures.</li>
 <li><strong>Sur les serveurs où le bot est présent :</strong> les ID des membres, des salons et des rôles ; les avertissements, les dossiers de modération et les notes du staff ; les niveaux, les giveaways et les suggestions ; et les réglages choisis par le staff de chaque serveur.</li>
-<li><strong>Tickets :</strong> si le staff du serveur l'active, la conversation d'un ticket est enregistrée sous forme de transcription à la fermeture du ticket.</li>
+<li><strong>Tickets :</strong> à la fermeture d'un ticket, la conversation est enregistrée sous forme de transcription, sauf si le staff du serveur désactive cette option. Les pièces jointes ne sont pas téléchargées.</li>
 <li><strong>Sauvegardes du serveur :</strong> si le staff utilise la commande de sauvegarde, nous conservons la structure du serveur (noms des salons, catégories, rôles et permissions), sans les messages.</li>
 <li><strong>Clés d'intégration :</strong> si un serveur connecte une intégration (par exemple Tebex), la clé est conservée sur notre serveur et n'est jamais affichée dans le navigateur.</li>
 </ul>
@@ -90,15 +110,25 @@
 <p>Uniquement à faire fonctionner le bot et le tableau de bord : modérer, montrer l'historique au staff, gérer les tickets et enregistrer les réglages de chaque serveur. Nous ne vendons pas les données, ne les utilisons pas pour la publicité et ne les partageons pas avec des tiers, sauf les fournisseurs nécessaires au fonctionnement du service (indiqués ci-dessous).</p>
 <h2>Pendant combien de temps</h2>
 <ul>
-<li>Dossiers de modération : <strong>365 jours</strong> par défaut.</li>
-<li>Transcriptions de tickets : <strong>30 jours</strong> par défaut, ou aucune conservation si le staff choisit de ne pas les garder.</li>
+<li>Dossiers de modération : <strong>30 jours</strong> par défaut, 365 au maximum.</li>
+<li>Transcriptions de tickets : <strong>7 jours</strong> par défaut, 90 au maximum, ou aucune conservation si le staff choisit de ne pas les garder.</li>
 <li>Le staff de chaque serveur peut modifier ces durées sur la page des données du tableau de bord et peut effacer les données des membres qui quittent le serveur.</li>
-<li>Si le bot est retiré d'un serveur, les données de ce serveur peuvent être supprimées sur demande.</li>
+<li>Avertissements : <strong>30 jours</strong> par défaut.</li>
+<li>Giveaways : 30 jours après leur fin. Suggestions déjà tranchées et évaluations : la même durée que les dossiers.</li>
+<li>Niveaux : par défaut, jusqu'à ce que la personne quitte le serveur.</li>
+<li>Achats Tebex vérifiés (ID de transaction et ID Discord) : jusqu'à leur suppression sur demande ou au départ du bot du serveur, pour éviter qu'un même achat serve deux fois.</li>
+<li>Si le bot est retiré d'un serveur, les données de ce serveur sont supprimées au bout de <strong>30 jours</strong>, ou plus tôt sur demande.</li>
 </ul>
 <h2>Où sont conservées les données</h2>
-<p>Sur notre propre serveur en Europe (Portugal). L'accès au tableau de bord passe par Cloudflare, qui protège et achemine les connexions. La connexion au compte se fait par Discord, selon les règles de confidentialité de Discord.</p>
+<p>Sur un serveur virtuel (VPS) loué à l'hébergeur WAAC et géré par nous, chiffrées sur le disque. L'accès au tableau de bord passe par Cloudflare, qui protège et achemine les connexions. La connexion au compte se fait par Discord, selon les règles de confidentialité de Discord.</p>
+<h2>Sécurité</h2>
+<p>Les données du bot sont conservées chiffrées (AES-256), séparées par serveur, et supprimées automatiquement à la fin des durées prévues. L'accès au tableau de bord est vérifié à chaque requête. Aucun système n'est totalement sûr : si une faille touche vos données, nous respecterons les obligations de notification prévues par la loi.</p>
+<h2>Ce qui reste sur Discord</h2>
+<p>Si le staff active les journaux, le bot publie dans des salons de ce serveur, ou dans d'autres choisis par le staff via un webhook, des informations comme les messages supprimés ou modifiés, les arrivées, les départs et les actions de modération. Ces publications restent sur Discord, sous le contrôle du staff, et non sur notre serveur.</p>
+<h2>Cookies et stockage dans le navigateur</h2>
+<p>Le tableau de bord n'utilise que les cookies nécessaires à la connexion. Le site et le tableau de bord enregistrent dans votre navigateur la langue choisie. Nous n'utilisons aucun cookie publicitaire ou d'analyse.</p>
 <h2>Vos droits</h2>
-<p>Vous pouvez demander à consulter, corriger ou supprimer les données que nous avons sur vous. Si vous êtes dans l'Union européenne, ces droits sont garantis par le RGPD. Le staff de tout serveur peut aussi effacer vos données de ce serveur avec l'option du tableau de bord qui permet d'oublier un membre. Pour toute demande, utilisez le contact ci-dessous.</p>
+<p>Vous pouvez demander à consulter, corriger ou supprimer les données que nous avons sur vous. Si vous êtes dans l'Union européenne, ces droits sont garantis par le RGPD. Le staff de tout serveur peut aussi effacer vos données de ce serveur avec l'option du tableau de bord qui permet d'oublier un membre. Pour toute demande, utilisez le contact ci-dessous. Vous pouvez aussi introduire une réclamation auprès de l'autorité de protection des données de votre pays (au Portugal, la CNPD).</p>
 <h2>Mineurs</h2>
 <p>Le bot suit les règles de Discord, qui n'autorise les comptes qu'à partir de 13 ans (ou de l'âge minimum dans votre pays).</p>
 <h2>Modifications</h2>
@@ -110,7 +140,7 @@
 <ul>
 <li><strong>Cuando entras en el panel:</strong> tu ID, nombre y avatar de Discord y la lista de tus servidores, que Discord nos envía cuando autorizas el inicio de sesión. Sirven para mostrar los servidores que puedes gestionar. La sesión se guarda solo en la memoria del servidor y termina cuando sales, cuando el bot se reinicia o al cabo de 12 horas.</li>
 <li><strong>En los servidores donde está el bot:</strong> ID de miembros, canales y roles; avisos, casos de moderación y notas del staff; niveles, sorteos y sugerencias; y los ajustes que elige el staff de cada servidor.</li>
-<li><strong>Tickets:</strong> si el staff del servidor lo activa, la conversación de un ticket se guarda como transcripción cuando el ticket se cierra.</li>
+<li><strong>Tickets:</strong> cuando se cierra un ticket, la conversación se guarda como transcripción, salvo que el staff del servidor lo desactive. Los archivos adjuntos no se descargan.</li>
 <li><strong>Copias de seguridad del servidor:</strong> si el staff usa el comando de copia de seguridad, guardamos la estructura del servidor (nombres de canales, categorías, roles y permisos), sin mensajes.</li>
 <li><strong>Claves de integraciones:</strong> si un servidor conecta una integración (por ejemplo, Tebex), la clave se guarda en nuestro servidor y nunca se muestra en el navegador.</li>
 </ul>
@@ -119,15 +149,25 @@
 <p>Solo para que el bot y el panel funcionen: moderar, mostrar el historial al staff, gestionar tickets y guardar los ajustes de cada servidor. No vendemos datos, no los usamos para publicidad y no los compartimos con terceros, excepto los proveedores necesarios para que el servicio funcione (indicados abajo).</p>
 <h2>Durante cuánto tiempo</h2>
 <ul>
-<li>Casos de moderación: <strong>365 días</strong> por defecto.</li>
-<li>Transcripciones de tickets: <strong>30 días</strong> por defecto, o nada si el staff elige no guardarlas.</li>
+<li>Casos de moderación: <strong>30 días</strong> por defecto, 365 como máximo.</li>
+<li>Transcripciones de tickets: <strong>7 días</strong> por defecto, 90 como máximo, o nada si el staff elige no guardarlas.</li>
 <li>El staff de cada servidor puede cambiar estos plazos en la página de datos del panel y puede borrar los datos de los miembros que salen del servidor.</li>
-<li>Si se retira el bot de un servidor, los datos de ese servidor se pueden borrar a petición.</li>
+<li>Avisos: <strong>30 días</strong> por defecto.</li>
+<li>Sorteos: 30 días después de terminar. Sugerencias ya decididas y valoraciones: el mismo plazo que los casos.</li>
+<li>Niveles: por defecto, hasta que la persona sale del servidor.</li>
+<li>Compras de Tebex verificadas (ID de la transacción e ID de Discord): hasta que se borren a petición o el bot salga del servidor, para que una misma compra no se use dos veces.</li>
+<li>Si se retira el bot de un servidor, los datos de ese servidor se borran a los <strong>30 días</strong>, o antes a petición.</li>
 </ul>
 <h2>Dónde se guardan los datos</h2>
-<p>En un servidor nuestro en Europa (Portugal). El acceso al panel pasa por Cloudflare, que protege y dirige las conexiones. El inicio de sesión se hace a través de Discord, con las reglas de privacidad del propio Discord.</p>
+<p>En un servidor virtual (VPS) alquilado a la empresa de alojamiento WAAC y gestionado por nosotros, cifrados en el disco. El acceso al panel pasa por Cloudflare, que protege y dirige las conexiones. El inicio de sesión se hace a través de Discord, con las reglas de privacidad del propio Discord.</p>
+<h2>Seguridad</h2>
+<p>Los datos del bot se guardan cifrados (AES-256), separados por servidor, y se borran automáticamente al terminar los plazos. El acceso al panel se comprueba en cada petición. Ningún sistema es totalmente seguro: si un fallo afecta a tus datos, cumpliremos las obligaciones de aviso previstas en la ley.</p>
+<h2>Lo que queda en Discord</h2>
+<p>Si el staff activa los registros, el bot publica en canales de ese servidor, o en otros que el staff elija mediante un webhook, información como mensajes borrados o editados, entradas, salidas y acciones de moderación. Esas publicaciones quedan en Discord, bajo el control del staff, y no en nuestro servidor.</p>
+<h2>Cookies y almacenamiento en el navegador</h2>
+<p>El panel solo usa las cookies necesarias para iniciar sesión. El sitio y el panel guardan en tu navegador el idioma que elegiste. No usamos cookies de publicidad ni de análisis.</p>
 <h2>Tus derechos</h2>
-<p>Puedes pedir ver, corregir o borrar los datos que tenemos sobre ti. Si estás en la Unión Europea, estos derechos están garantizados por el RGPD. El staff de cualquier servidor también puede borrar tus datos de ese servidor con la opción del panel para olvidar a un miembro. Para solicitudes, usa el contacto de abajo.</p>
+<p>Puedes pedir ver, corregir o borrar los datos que tenemos sobre ti. Si estás en la Unión Europea, estos derechos están garantizados por el RGPD. El staff de cualquier servidor también puede borrar tus datos de ese servidor con la opción del panel para olvidar a un miembro. Para solicitudes, usa el contacto de abajo. También puedes reclamar ante la autoridad de protección de datos de tu país (en Portugal, la CNPD).</p>
 <h2>Menores</h2>
 <p>El bot sigue las reglas de Discord, que solo permite cuentas a partir de los 13 años (o de la edad mínima de tu país).</p>
 <h2>Cambios</h2>
@@ -139,7 +179,7 @@
 <ul>
 <li><strong>Wenn du dich im Dashboard anmeldest:</strong> deine Discord-ID, dein Name und dein Avatar sowie die Liste deiner Server, die Discord uns übermittelt, wenn du die Anmeldung autorisierst. Damit zeigen wir dir die Server an, die du verwalten kannst. Die Sitzung liegt nur im Arbeitsspeicher des Servers und endet, wenn du dich abmeldest, wenn der Bot neu startet oder nach 12 Stunden.</li>
 <li><strong>Auf Servern, auf denen der Bot ist:</strong> IDs von Mitgliedern, Kanälen und Rollen; Verwarnungen, Moderationsfälle und Notizen des Teams; Level, Verlosungen und Vorschläge; und die Einstellungen, die das Team des jeweiligen Servers wählt.</li>
-<li><strong>Tickets:</strong> Wenn das Team des Servers es aktiviert, wird die Unterhaltung eines Tickets beim Schließen als Transkript gespeichert.</li>
+<li><strong>Tickets:</strong> Beim Schließen eines Tickets wird die Unterhaltung als Transkript gespeichert, außer das Team des Servers schaltet das ab. Anhänge werden nicht heruntergeladen.</li>
 <li><strong>Server-Backups:</strong> Wenn das Team den Backup-Befehl nutzt, speichern wir die Struktur des Servers (Namen von Kanälen, Kategorien und Rollen sowie Berechtigungen), ohne Nachrichten.</li>
 <li><strong>Schlüssel für Integrationen:</strong> Wenn ein Server eine Integration verbindet (zum Beispiel Tebex), wird der Schlüssel auf unserem Server gespeichert und nie im Browser angezeigt.</li>
 </ul>
@@ -148,15 +188,25 @@
 <p>Nur damit der Bot und das Dashboard funktionieren: moderieren, dem Team den Verlauf zeigen, Tickets verwalten und die Einstellungen jedes Servers speichern. Wir verkaufen keine Daten, nutzen sie nicht für Werbung und geben sie nicht an Dritte weiter, außer an die Anbieter, die für den Betrieb des Dienstes nötig sind (siehe unten).</p>
 <h2>Wie lange wir sie aufbewahren</h2>
 <ul>
-<li>Moderationsfälle: standardmäßig <strong>365 Tage</strong>.</li>
-<li>Ticket-Transkripte: standardmäßig <strong>30 Tage</strong> oder gar nicht, wenn das Team sie nicht aufbewahren möchte.</li>
+<li>Moderationsfälle: standardmäßig <strong>30 Tage</strong>, höchstens 365.</li>
+<li>Ticket-Transkripte: standardmäßig <strong>7 Tage</strong>, höchstens 90, oder gar nicht, wenn das Team sie nicht aufbewahren möchte.</li>
 <li>Das Team jedes Servers kann diese Fristen auf der Datenseite des Dashboards ändern und die Daten von Mitgliedern löschen, die den Server verlassen.</li>
-<li>Wird der Bot von einem Server entfernt, können die Daten dieses Servers auf Anfrage gelöscht werden.</li>
+<li>Verwarnungen: standardmäßig <strong>30 Tage</strong>.</li>
+<li>Verlosungen: 30 Tage nach ihrem Ende. Entschiedene Vorschläge und Bewertungen: gleiche Frist wie Moderationsfälle.</li>
+<li>Level: standardmäßig, bis die Person den Server verlässt.</li>
+<li>Bestätigte Tebex-Käufe (Transaktions-ID und Discord-ID): bis sie auf Anfrage gelöscht werden oder der Bot den Server verlässt, damit ein Kauf nicht zweimal genutzt wird.</li>
+<li>Wird der Bot von einem Server entfernt, werden die Daten dieses Servers nach <strong>30 Tagen</strong> gelöscht, auf Anfrage auch früher.</li>
 </ul>
 <h2>Wo die Daten liegen</h2>
-<p>Auf einem eigenen Server in Europa (Portugal). Der Zugriff auf das Dashboard läuft über Cloudflare, das die Verbindungen schützt und weiterleitet. Die Anmeldung erfolgt über Discord, nach den Datenschutzregeln von Discord.</p>
+<p>Auf einem virtuellen Server (VPS), den wir beim Hosting-Anbieter WAAC mieten und selbst verwalten, verschlüsselt auf der Festplatte. Der Zugriff auf das Dashboard läuft über Cloudflare, das die Verbindungen schützt und weiterleitet. Die Anmeldung erfolgt über Discord, nach den Datenschutzregeln von Discord.</p>
+<h2>Sicherheit</h2>
+<p>Die Daten des Bots werden verschlüsselt (AES-256) und nach Servern getrennt gespeichert und nach Ablauf der Fristen automatisch gelöscht. Der Zugriff auf das Dashboard wird bei jeder Anfrage geprüft. Kein System ist völlig sicher: Betrifft eine Sicherheitslücke deine Daten, erfüllen wir die gesetzlichen Meldepflichten.</p>
+<h2>Was auf Discord bleibt</h2>
+<p>Wenn das Team die Logs aktiviert, veröffentlicht der Bot in Kanälen dieses Servers oder in anderen, die das Team per Webhook auswählt, Informationen wie gelöschte oder bearbeitete Nachrichten, Beitritte, Austritte und Moderationsaktionen. Diese Beiträge bleiben auf Discord unter der Kontrolle des Teams und liegen nicht auf unserem Server.</p>
+<h2>Cookies und Speicher im Browser</h2>
+<p>Das Dashboard nutzt nur die Cookies, die für die Anmeldung nötig sind. Website und Dashboard speichern die gewählte Sprache in deinem Browser. Wir verwenden keine Werbe- oder Analyse-Cookies.</p>
 <h2>Deine Rechte</h2>
-<p>Du kannst verlangen, die Daten, die wir über dich haben, einzusehen, zu berichtigen oder löschen zu lassen. Wenn du in der Europäischen Union bist, sind diese Rechte durch die DSGVO garantiert. Das Team jedes Servers kann deine Daten dieses Servers auch mit der Dashboard-Option zum Vergessen eines Mitglieds löschen. Für Anfragen nutze den Kontakt unten.</p>
+<p>Du kannst verlangen, die Daten, die wir über dich haben, einzusehen, zu berichtigen oder löschen zu lassen. Wenn du in der Europäischen Union bist, sind diese Rechte durch die DSGVO garantiert. Das Team jedes Servers kann deine Daten dieses Servers auch mit der Dashboard-Option zum Vergessen eines Mitglieds löschen. Für Anfragen nutze den Kontakt unten. Du kannst dich auch bei der Datenschutzbehörde deines Landes beschweren (in Portugal: CNPD).</p>
 <h2>Minderjährige</h2>
 <p>Der Bot folgt den Regeln von Discord, das Konten erst ab 13 Jahren (oder dem Mindestalter in deinem Land) erlaubt.</p>
 <h2>Änderungen</h2>

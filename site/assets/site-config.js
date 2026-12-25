@@ -11,12 +11,12 @@ window.ZK = {
   hide: ["scripts"],
 
   // Bot de moderação
-  botInvite: "https://discord.com/oauth2/authorize?client_id=1585658337364803646&permissions=8&scope=bot+applications.commands",
+  botInvite: "https://discord.com/oauth2/authorize?client_id=1585658337364803646&permissions=2253226012437686&scope=bot+applications.commands",
   botDashboard: "https://painel.zkmoddashboard.com",
 
   // Os teus links
   store: "",                    // a tua loja Tebex, ex.: "https://zkscripts.tebex.io"
-  discordServer: "",            // convite do teu Discord, ex.: "https://discord.gg/xxxxxxx"
+  discordServer: "https://discord.gg/mrSr2xSJfc",            // convite do teu Discord, ex.: "https://discord.gg/xxxxxxx"
   github: "",                   // ex.: "https://github.com/teu-nome/zk-project"
   contactEmail: "",             // ex.: "contacto@zkmoddashboard.com" (usado nos Termos e na Privacidade)
 

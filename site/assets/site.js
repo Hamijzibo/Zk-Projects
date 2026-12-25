@@ -143,7 +143,7 @@
 
   // contacto nos textos legais
   document.querySelectorAll('[data-contact]').forEach((el) => {
-    el.innerHTML = C.contactEmail ? `<span data-t="legal.contact"></span> <a href="mailto:${C.contactEmail}">${C.contactEmail}</a>` : '<span data-t="legal.contactDiscord"></span>';
+    el.innerHTML = C.contactEmail ? `<span data-t="legal.contact"></span> <a href="mailto:${C.contactEmail}">${C.contactEmail}</a>` : C.discordServer ? `<a href="${C.discordServer}" target="_blank" rel="noopener" data-t="legal.contactDiscord"></a>` : '<span data-t="legal.contactDiscord"></span>';
   });
 
   // ---------- imagens em grande ----------

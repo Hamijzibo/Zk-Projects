@@ -69,7 +69,7 @@ pt: {
   "bot.faqH": "Perguntas frequentes",
   "q1": "É mesmo grátis?", "a1": "Sim. O bot e o dashboard são grátis para qualquer servidor. Se quiseres, podes apoiar o projeto com uma doação.",
   "q2": "Que dados é que o bot guarda?", "a2": "Só o necessário para funcionar: IDs do Discord, avisos, casos e as definições do teu servidor. Não guarda passwords nem e-mails. Lê a <a href=\"privacy.html\">política de privacidade</a>.",
-  "q3": "Porque é que o bot pede permissão de administrador?", "a3": "Para moderar e gerir canais, cargos e tickets sem falhas. Podes tirar permissões ao cargo do bot depois de o adicionares, mas algumas funções deixam de funcionar.",
+  "q3": "O bot precisa de ser administrador?", "a3": "Não. Pede só as permissões que usa: moderar membros, gerir canais, cargos e mensagens. Se tiveres canais privados que ele deva usar, como o dos registos, dá-lhe acesso a esses canais.",
   "q4": "O bot não consegue castigar alguém. Porquê?", "a4": "O cargo do bot tem de estar acima do cargo dessa pessoa. Em Definições do servidor → Cargos, arrasta o cargo do bot para o topo.",
   "q5": "Onde peço ajuda ou dou sugestões?", "a5": "No nosso Discord, ou abrindo um pedido no GitHub do projeto.",
 
@@ -174,7 +174,7 @@ en: {
   "bot.faqH": "Frequently asked questions",
   "q1": "Is it really free?", "a1": "Yes. The bot and the dashboard are free for any server. If you like, you can support the project with a donation.",
   "q2": "What data does the bot store?", "a2": "Only what it needs to work: Discord IDs, warnings, cases and your server settings. It never stores passwords or emails. Read the <a href=\"privacy.html\">privacy policy</a>.",
-  "q3": "Why does the bot ask for administrator permission?", "a3": "So it can moderate and manage channels, roles and tickets without failing. You can remove permissions from the bot's role after adding it, but some features will stop working.",
+  "q3": "Does the bot need to be an administrator?", "a3": "No. It only asks for the permissions it uses: moderating members and managing channels, roles and messages. If it should use private channels, such as the logs channel, give it access to them.",
   "q4": "The bot can't punish someone. Why?", "a4": "The bot's role must be above that person's role. In Server Settings → Roles, drag the bot's role to the top.",
   "q5": "Where can I get help or send suggestions?", "a5": "On our Discord, or by opening an issue on the project's GitHub.",
 
@@ -280,7 +280,7 @@ fr: {
   "bot.faqH": "Questions fréquentes",
   "q1": "C'est vraiment gratuit ?", "a1": "Oui. Le bot et le tableau de bord sont gratuits pour tous les serveurs. Si vous le souhaitez, vous pouvez soutenir le projet par un don.",
   "q2": "Quelles données le bot conserve-t-il ?", "a2": "Seulement le nécessaire : identifiants Discord, avertissements, sanctions et réglages de votre serveur. Jamais de mots de passe ni d'e-mails. Lisez la <a href=\"privacy.html\">politique de confidentialité</a>.",
-  "q3": "Pourquoi le bot demande-t-il la permission administrateur ?", "a3": "Pour modérer et gérer salons, rôles et tickets sans erreur. Vous pouvez retirer des permissions au rôle du bot après l'avoir ajouté, mais certaines fonctions ne marcheront plus.",
+  "q3": "Le bot doit-il être administrateur ?", "a3": "Non. Il ne demande que les permissions qu'il utilise : modérer les membres et gérer les salons, les rôles et les messages. S'il doit utiliser des salons privés, comme celui des journaux, donnez-lui accès à ces salons.",
   "q4": "Le bot n'arrive pas à sanctionner quelqu'un. Pourquoi ?", "a4": "Le rôle du bot doit être au-dessus du rôle de cette personne. Dans Paramètres du serveur → Rôles, faites glisser le rôle du bot tout en haut.",
   "q5": "Où demander de l'aide ou envoyer des suggestions ?", "a5": "Sur notre Discord, ou en ouvrant une demande sur le GitHub du projet.",
 
@@ -386,7 +386,7 @@ es: {
   "bot.faqH": "Preguntas frecuentes",
   "q1": "¿De verdad es gratis?", "a1": "Sí. El bot y el panel son gratis para cualquier servidor. Si quieres, puedes apoyar el proyecto con una donación.",
   "q2": "¿Qué datos guarda el bot?", "a2": "Solo lo necesario para funcionar: IDs de Discord, avisos, casos y los ajustes de tu servidor. Nunca guarda contraseñas ni correos. Lee la <a href=\"privacy.html\">política de privacidad</a>.",
-  "q3": "¿Por qué el bot pide permiso de administrador?", "a3": "Para moderar y gestionar canales, roles y tickets sin fallos. Puedes quitar permisos al rol del bot después de añadirlo, pero algunas funciones dejarán de funcionar.",
+  "q3": "¿El bot necesita ser administrador?", "a3": "No. Solo pide los permisos que usa: moderar miembros y gestionar canales, roles y mensajes. Si debe usar canales privados, como el de registros, dale acceso a esos canales.",
   "q4": "El bot no puede castigar a alguien. ¿Por qué?", "a4": "El rol del bot tiene que estar por encima del rol de esa persona. En Ajustes del servidor → Roles, arrastra el rol del bot arriba del todo.",
   "q5": "¿Dónde pido ayuda o envío sugerencias?", "a5": "En nuestro Discord, o abriendo una incidencia en el GitHub del proyecto.",
 
@@ -492,7 +492,7 @@ de: {
   "bot.faqH": "Häufige Fragen",
   "q1": "Ist das wirklich kostenlos?", "a1": "Ja. Bot und Dashboard sind für jeden Server kostenlos. Wenn du magst, kannst du das Projekt mit einer Spende unterstützen.",
   "q2": "Welche Daten speichert der Bot?", "a2": "Nur was er zum Funktionieren braucht: Discord-IDs, Verwarnungen, Fälle und deine Servereinstellungen. Niemals Passwörter oder E-Mails. Lies die <a href=\"privacy.html\">Datenschutzerklärung</a>.",
-  "q3": "Warum will der Bot Administratorrechte?", "a3": "Damit er Kanäle, Rollen und Tickets zuverlässig moderieren und verwalten kann. Du kannst der Bot-Rolle danach Rechte entziehen, aber manche Funktionen gehen dann nicht mehr.",
+  "q3": "Muss der Bot Administrator sein?", "a3": "Nein. Er fragt nur nach den Rechten, die er nutzt: Mitglieder moderieren sowie Kanäle, Rollen und Nachrichten verwalten. Soll er private Kanäle nutzen, etwa den Log-Kanal, gib ihm dort Zugriff.",
   "q4": "Der Bot kann jemanden nicht bestrafen. Warum?", "a4": "Die Rolle des Bots muss über der Rolle dieser Person stehen. Unter Servereinstellungen → Rollen ziehst du die Bot-Rolle ganz nach oben.",
   "q5": "Wo bekomme ich Hilfe oder kann Vorschläge machen?", "a5": "Auf unserem Discord oder über ein Issue im GitHub des Projekts.",
 
