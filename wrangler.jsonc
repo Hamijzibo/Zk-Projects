@@ -3,7 +3,7 @@
   "name": "zk-projects",
   "compatibility_date": "2026-12-01",
   "assets": {
-    "directory": "./site",
+    "directory": "directory": "./zk-project/site",
     "not_found_handling": "404-page"
   }
 }
