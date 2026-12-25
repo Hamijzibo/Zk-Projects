@@ -23,7 +23,7 @@
         <p class="lead" data-t="home.lead"></p>
         <div class="actions">
           <a class="btn btn-main" data-link="botInvite" data-icon="plus" href="#"><span data-t="home.cta1"></span></a>
-          <a class="btn btn-ghost" href="moderation-bot.html" data-t="home.cta2"></a>
+          <a class="btn btn-ghost" href="moderation-bot.html" data-t="home.cta2" data-hide-with="bot"></a>
         </div>
       </div>
       <div class="feed cut" aria-hidden="true">
@@ -40,7 +40,7 @@
         <p class="muted" data-t="home.projectsLead"></p>
       </div>
       <div class="projects">
-        <article class="project">
+        <article class="project" data-hide-with="bot">
           <div>
             <div class="project-meta"><span class="pill live" data-t="pill.live"></span><span class="pill" data-t="pill.free"></span><span class="pill">Discord</span></div>
             <h3 style="font-size:1.8rem">ZK Moderation</h3>
@@ -49,7 +49,7 @@
           </div>
           <a class="project-shot cut" href="moderation-bot.html" tabindex="-1"><img src="assets/shots/home.webp" alt="" data-t-alt="cap.home" width="1400" height="788" loading="lazy"></a>
         </article>
-        <article class="project soon">
+        <article class="project soon" data-hide-with="scripts">
           <div>
             <div class="project-meta"><span class="pill" data-t="pill.soon"></span><span class="pill">RedM</span></div>
             <h3 style="font-size:1.8rem" data-t="proj.scripts.name"></h3>
@@ -62,7 +62,7 @@
     </div>
   </section>
 
-  <section class="section">
+  <section class="section" data-hide-with="support">
     <div class="wrap">
       <div class="support-band cut">
         <div><h2 data-t="band.h"></h2><p class="muted" style="margin:0" data-t="band.p"></p></div>
