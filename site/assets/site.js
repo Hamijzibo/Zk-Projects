@@ -16,6 +16,15 @@
   let lang = pickLang();
   const t = (k) => (T[lang] && T[lang][k] != null ? T[lang][k] : (T.en && T.en[k]) || k);
 
+  // ---------- modo de manutenção ----------
+  if (C.maintenance && !/[?&]preview/.test(location.search)) {
+    document.documentElement.lang = lang;
+    document.title = 'ZK Project · ' + t('maint.h');
+    const disc = C.discordServer ? `<div class="actions"><a class="btn btn-main" href="${C.discordServer}" target="_blank" rel="noopener">Discord</a></div>` : '';
+    document.body.innerHTML = `<main class="wrap" style="min-height:90vh;display:grid;place-content:center">
+      <p class="hud">ZK://MAINTENANCE</p><h1>${t('maint.h')}</h1><p class="lead">${t('maint.p')}</p>${disc}</main>`;
+    return;
+  }
   const page = document.body.dataset.page || '';
   const icon = {
     plus: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>',
