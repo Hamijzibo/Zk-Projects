@@ -8,8 +8,7 @@ window.ZK = {
   maintenance: false,
 
   // Abas escondidas: "bot", "scripts", "roadmap", "support". Para mostrar todas: hide: []
-  hide: ["scripts"],
-  hide: ["roadmap"],
+  hide: ["scripts", "roadmap"],
 
   // Bot de moderação
   botInvite: "https://discord.com/oauth2/authorize?client_id=1585658337364803646&permissions=2253226012437686&scope=bot+applications.commands",
@@ -18,7 +17,7 @@ window.ZK = {
   // Os teus links
   store: "",                    // a tua loja Tebex, ex.: "https://zkscripts.tebex.io"
   discordServer: "https://discord.gg/mrSr2xSJfc",            // convite do teu Discord, ex.: "https://discord.gg/xxxxxxx"
-  github: "hhttps://github.com/Hamijzibo/Zk-Projects",                   // ex.: "hhttps://github.com/teu_nick/o teu trabalho"
+  github: "https://github.com/Hamijzibo/Zk-Projects",                   // ex.: "https://github.com/teu-nome/zk-project"
   contactEmail: "",             // ex.: "contacto@zkmoddashboard.com" (usado nos Termos e na Privacidade)
 
   // Doações
