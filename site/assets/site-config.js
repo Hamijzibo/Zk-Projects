@@ -18,7 +18,7 @@ window.ZK = {
   // Os teus links
   store: "",                    // a tua loja Tebex, ex.: "https://zkscripts.tebex.io"
   discordServer: "https://discord.gg/mrSr2xSJfc",            // convite do teu Discord, ex.: "https://discord.gg/xxxxxxx"
-  github: "",                   // ex.: "hhttps://github.com/Hamijzibo/Zk-Projects"
+  github: "hhttps://github.com/Hamijzibo/Zk-Projects",                   // ex.: "hhttps://github.com/teu_nick/o teu trabalho"
   contactEmail: "",             // ex.: "contacto@zkmoddashboard.com" (usado nos Termos e na Privacidade)
 
   // Doações
