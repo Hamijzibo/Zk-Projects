@@ -157,10 +157,10 @@
   // ---------- feed de moderação ao vivo ----------
   const feed = document.getElementById('feedList');
   const SCRIPT = [
-    { who: 'ghost_88', color: '#ff7fae', text: 'feed.scam', strike: true },
+    { who: 'feed.who', color: '#ff7fae', text: 'feed.scam', strike: true },
     { who: 'ZK Moderation', bot: true, card: 'feed.scamAct' },
     { who: 'ZK Moderation', bot: true, card: 'feed.raid', warn: true },
-    { who: 'spammer01', color: '#f6c177', text: 'feed.spam', strike: true },
+    { who: 'feed.who', color: '#f6c177', text: 'feed.spam', strike: true },
     { who: 'ZK Moderation', bot: true, card: 'feed.spamAct' },
     { who: 'ZK Moderation', bot: true, card: 'feed.ticket' },
     { who: 'ZK Moderation', bot: true, card: 'feed.welcome' },
@@ -169,10 +169,10 @@
   function feedItem(m, isNew) {
     const li = document.createElement('li');
     li.className = 'feed-item' + (isNew ? ' new' : '');
-    const av = m.bot ? '<div class="avatar" style="background:#6fe6cf">ZK</div>' : `<div class="avatar" style="background:${m.color}">${m.who[0].toUpperCase()}</div>`;
+    const av = m.bot ? '<div class="avatar" style="background:#6fe6cf">ZK</div>' : `<div class="avatar" style="background:${m.color}">${t(m.who)[0]}</div>`;
     const now = new Date();
     const time = now.toLocaleTimeString(lang, { hour: '2-digit', minute: '2-digit' });
-    li.innerHTML = `${av}<div><div class="feed-who">${m.who}${m.bot ? '<span class="tag">BOT</span>' : ''}<span class="feed-time">${time}</span></div>
+    li.innerHTML = `${av}<div><div class="feed-who">${m.bot ? m.who : `<span data-t="${m.who}">${t(m.who)}</span>`}${m.bot ? '<span class="tag">BOT</span>' : ''}<span class="feed-time">${time}</span></div>
       ${m.text ? `<div class="feed-text">${m.strike ? '<s>' : ''}<span data-t="${m.text}">${t(m.text)}</span>${m.strike ? '</s>' : ''}</div>` : ''}
       ${m.card ? `<div class="feed-card${m.warn ? ' warn' : ''}" data-t="${m.card}">${t(m.card)}</div>` : ''}</div>`;
     return li;

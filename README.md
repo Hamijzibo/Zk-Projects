@@ -1,6 +1,6 @@
 # ZK Project
 
-Free Bot Moderation and scripts for RedM servers.
+Free Discord bots and scripts for RedM servers.
 
 🌐 **Website:** https://zkmoddashboard.com
 
@@ -9,16 +9,17 @@ Free Bot Moderation and scripts for RedM servers.
 | Project | Status | Links |
 |---|---|---|
 | **ZK Moderation**: a Discord moderation bot with a web dashboard in 5 languages | ✅ Available, free | [Add to Discord](https://discord.com/oauth2/authorize?client_id=1585658337364803646&permissions=2253226012437686&scope=bot+applications.commands) · [Dashboard](https://painel.zkmoddashboard.com) · [Page](https://zkmoddashboard.com/moderation-bot.html) |
-| **Scripts for RedM** | 🛠️ In development |
+| **Scripts for RedM** | 🛠️ In development | [Roadmap](ROADMAP.md) |
 
 ## Help and suggestions
 
 - 🐞 Found a bug? [Open a "Bug" issue](../../issues/new/choose).
 - 💡 Have an idea? [Open a "Suggestion" issue](../../issues/new/choose).
+- 📋 What's next: [ROADMAP.md](ROADMAP.md) · What changed: [CHANGELOG.md](CHANGELOG.md)
 
 ## Support
 
-Everything is free. If you'd like to pay for a coffee. : https://zkmoddashboard.com/support.html
+Everything is free. If you'd like to help pay for the server and development time: https://zkmoddashboard.com/support.html
 
 ## This repository
 
