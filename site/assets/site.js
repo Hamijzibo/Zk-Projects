@@ -17,7 +17,10 @@
   const t = (k) => (T[lang] && T[lang][k] != null ? T[lang][k] : (T.en && T.en[k]) || k);
 
   // ---------- modo de manutenção ----------
-  if (C.maintenance && !/[?&]preview/.test(location.search)) {
+  // os Termos e a Privacidade ficam sempre visíveis, mesmo em manutenção
+  const legal = ['terms', 'privacy'].includes(document.body.dataset.page);
+  if (C.maintenance && !legal && !/[?&]preview/.test(location.search)) {
+    lang = 'en'; // o aviso aparece sempre em inglês; não muda a língua guardada do visitante
     document.documentElement.lang = lang;
     document.title = 'ZK Project · ' + t('maint.h');
     const disc = C.discordServer ? `<div class="actions"><a class="btn btn-main" href="${C.discordServer}" target="_blank" rel="noopener">Discord</a></div>` : '';
@@ -193,13 +196,13 @@
     document.querySelectorAll('[data-t-alt]').forEach((el) => { el.alt = t(el.dataset.tAlt); });
     document.querySelectorAll('[data-t-aria]').forEach((el) => { el.setAttribute('aria-label', t(el.dataset.tAria)); });
     if (document.body.dataset.title) document.title = t(document.body.dataset.title);
-    // textos longos (termos e privacidade): só existem em pt e en
+    // textos longos (termos e privacidade): um <article data-doc> por língua; se faltar, mostra o inglês
     const docs = document.querySelectorAll('[data-doc]');
     if (docs.length) {
-      const show = lang === 'pt' ? 'pt' : 'en';
+      const show = [...docs].some((d) => d.dataset.doc === lang) ? lang : 'en';
       docs.forEach((d) => { d.hidden = d.dataset.doc !== show; });
       const note = document.getElementById('docNote');
-      if (note) { const n = lang === 'pt' || lang === 'en' ? '' : t('legal.onlyEnPt'); note.textContent = n; note.hidden = !n; }
+      if (note) { const n = show === lang ? '' : t('legal.onlyEnPt'); note.textContent = n; note.hidden = !n; }
     }
   }
   apply();
