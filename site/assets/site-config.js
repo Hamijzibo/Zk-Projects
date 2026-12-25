@@ -5,7 +5,7 @@
 window.ZK = {
   // Manutenção: põe true para mostrar o aviso de manutenção em todas as páginas.
   // Para veres o site na mesma durante a manutenção, junta ?preview ao endereço (ex.: zkmoddashboard.com/?preview).
-  maintenance: false,
+  maintenance: true,
 
   // Bot de moderação
   botInvite: "https://discord.com/oauth2/authorize?client_id=1585658337364803646&permissions=8&scope=bot+applications.commands",
