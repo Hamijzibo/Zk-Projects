@@ -1,0 +1,28 @@
+// ============================================================
+//  ZK Project · links do site
+//  Muda só o que está entre aspas. O que ficar vazio ("") não aparece no site.
+// ============================================================
+window.ZK = {
+  // Bot de moderação
+  botInvite: "https://discord.com/oauth2/authorize?client_id=1585658337364803646&permissions=8&scope=bot+applications.commands",
+  botDashboard: "https://painel.zkmoddashboard.com",
+
+  // Os teus links
+  store: "",                    // a tua loja Tebex, ex.: "https://zkscripts.tebex.io"
+  discordServer: "",            // convite do teu Discord, ex.: "https://discord.gg/xxxxxxx"
+  github: "",                   // ex.: "https://github.com/teu-nome/zk-project"
+  contactEmail: "",             // ex.: "contacto@zkmoddashboard.com" (usado nos Termos e na Privacidade)
+
+  // Doações
+  paypal: "",                   // ex.: "https://www.paypal.com/donate/?hosted_button_id=XXXX" ou "https://paypal.me/teunome"
+  revolut: "",                  // ex.: "https://revolut.me/teunome"
+  kofi: "",                     // opcional, ex.: "https://ko-fi.com/teunome"
+
+  // Carteiras de cripto: copia o endereço com cuidado. Apaga as linhas que não usares.
+  crypto: [
+    { name: "Bitcoin", network: "BTC", address: "" },
+    { name: "Ethereum", network: "ERC-20", address: "" },
+    { name: "USDT", network: "TRC-20", address: "" },
+    { name: "Solana", network: "SOL", address: "" },
+  ],
+};

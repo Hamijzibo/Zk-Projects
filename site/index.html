@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ZK Project</title>
+<meta name="description" content="ZK Project: free Discord moderation bot and scripts for RedM servers.">
+<meta name="theme-color" content="#0a1420">
+<meta property="og:title" content="ZK Project">
+<meta property="og:description" content="Free Discord moderation bot and scripts for RedM servers.">
+<meta property="og:image" content="assets/og-image.jpg">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body data-page="home" data-title="page.home">
+<header data-part="top"></header>
+<main>
+  <section class="hero">
+    <div class="wrap">
+      <div>
+        <p class="hud">ZK://PROJECT</p>
+        <h1 data-t="home.h1"></h1>
+        <p class="lead" data-t="home.lead"></p>
+        <div class="actions">
+          <a class="btn btn-main" data-link="botInvite" data-icon="plus" href="#"><span data-t="home.cta1"></span></a>
+          <a class="btn btn-ghost" href="moderation-bot.html" data-t="home.cta2"></a>
+        </div>
+      </div>
+      <div class="feed cut" aria-hidden="true">
+        <div class="feed-bar"><span class="feed-dot"></span><b data-t="feed.bar"></b><span class="hud" data-t="feed.live"></span></div>
+        <ul class="feed-list" id="feedList"></ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="projects">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 data-t="home.projects"></h2>
+        <p class="muted" data-t="home.projectsLead"></p>
+      </div>
+      <div class="projects">
+        <article class="project">
+          <div>
+            <div class="project-meta"><span class="pill live" data-t="pill.live"></span><span class="pill" data-t="pill.free"></span><span class="pill">Discord</span></div>
+            <h3 style="font-size:1.8rem">ZK Moderation</h3>
+            <p class="muted" data-t="proj.bot.desc"></p>
+            <div class="actions"><a class="btn btn-ghost" href="moderation-bot.html" data-t="proj.bot.cta"></a></div>
+          </div>
+          <a class="project-shot cut" href="moderation-bot.html" tabindex="-1"><img src="assets/shots/home.webp" alt="" data-t-alt="cap.home" width="1400" height="788" loading="lazy"></a>
+        </article>
+        <article class="project soon">
+          <div>
+            <div class="project-meta"><span class="pill" data-t="pill.soon"></span><span class="pill">RedM</span></div>
+            <h3 style="font-size:1.8rem" data-t="proj.scripts.name"></h3>
+            <p class="muted" data-t="proj.scripts.desc"></p>
+            <div class="actions"><a class="btn btn-ghost" href="scripts.html" data-t="proj.scripts.cta"></a></div>
+          </div>
+          <div class="project-shot cut"><span class="hud" data-t="soon.img"></span></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap">
+      <div class="support-band cut">
+        <div><h2 data-t="band.h"></h2><p class="muted" style="margin:0" data-t="band.p"></p></div>
+        <a class="btn btn-main" href="support.html" data-t="band.cta"></a>
+      </div>
+    </div>
+  </section>
+</main>
+<footer data-part="foot"></footer>
+<script src="assets/site-config.js"></script>
+<script src="assets/i18n.js"></script>
+<script src="assets/site.js"></script>
+</body>
+</html>
