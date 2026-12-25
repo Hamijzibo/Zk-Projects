@@ -26,6 +26,13 @@
     return;
   }
   const page = document.body.dataset.page || '';
+  // ---------- páginas escondidas ----------
+  const preview = /[?&]preview/.test(location.search);
+  // as abas escondidas nunca aparecem no menu; com ?preview ainda dá para abrir a página pelo endereço
+  const hidden = new Set(C.hide || []);
+  const FILE = { bot: 'moderation-bot.html', scripts: 'scripts.html', roadmap: 'roadmap.html', support: 'support.html' };
+  if (hidden.has(page) && !preview) { location.replace('index.html'); return; }
+  const hiddenFiles = [...hidden].map((k) => FILE[k]).filter(Boolean);
   const icon = {
     plus: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>',
     panel: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="1"/><path d="M9 4v16"/></svg>',
@@ -35,7 +42,7 @@
   // ---------- cabeçalho ----------
   const top = document.querySelector('[data-part="top"]');
   if (top) {
-    const link = (href, key, id) => `<a href="${href}" data-t="${key}"${page === id ? ' aria-current="page"' : ''}></a>`;
+    const link = (href, key, id) => (hidden.has(id) ? '' : `<a href="${href}" data-t="${key}"${page === id ? ' aria-current="page"' : ''}></a>`);
     top.className = 'top';
     top.innerHTML = `<div class="wrap">
       <a class="brand" href="index.html">${mark}<span>ZK Project</span></a>
@@ -86,6 +93,15 @@
       </ul></div>
     </div>
     <div class="wrap" style="display:block;margin-top:32px"><p class="small" data-t="foot.rights"></p></div>`;
+  }
+
+  // tira os links para as páginas escondidas (rodapé, página inicial…)
+  if (hiddenFiles.length) {
+    document.querySelectorAll('[data-hide-with]').forEach((el) => { if (hidden.has(el.dataset.hideWith)) el.remove(); });
+    document.querySelectorAll('a[href]').forEach((a) => {
+      if (!hiddenFiles.includes(a.getAttribute('href'))) return;
+      const li = a.closest('li'); if (li && li.closest('.foot')) li.remove(); else if (!a.closest('[data-hide-with]')) a.remove();
+    });
   }
 
   // ---------- links vindos do site-config.js ----------
