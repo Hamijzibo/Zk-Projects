@@ -5,7 +5,7 @@
 window.ZK = {
   // Manutenção: põe true para mostrar o aviso de manutenção em todas as páginas.
   // Para veres o site na mesma durante a manutenção, junta ?preview ao endereço (ex.: zkmoddashboard.com/?preview).
-  maintenance: true,
+  maintenance: false,
 
   // Abas escondidas: "bot", "scripts", "roadmap", "support". Para mostrar todas: hide: []
   hide: ["scripts", "roadmap"],
