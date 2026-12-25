@@ -35,7 +35,7 @@ pt: {
   "proj.scripts.desc": "Scripts para servidores RedM, com interface própria. Os primeiros são de pesca.",
   "proj.scripts.cta": "Ver o que vem aí", "soon.img": "Imagens em breve",
   "band.h": "Gostas do que fazemos?",
-  "band.p": "Tudo é grátis. Se quiseres ajudar, um café é sempre bem-vindo ☕",
+  "band.p": "O bot é grátis. Se quiseres ajudar, um café é sempre bem-vindo ☕",
   "band.cta": "Ver formas de apoiar",
 
   "page.bot": "ZK Moderation · Bot de moderação grátis para Discord",
@@ -142,7 +142,7 @@ en: {
   "proj.scripts.desc": "Scripts for RedM servers with their own interface. Fishing comes first.",
   "proj.scripts.cta": "See what's coming", "soon.img": "Pictures coming soon",
   "band.h": "Like what we do?",
-  "band.p": "Everything is free. If you'd like to help, a coffee is always welcome ☕",
+  "band.p": "The bot is free. If you'd like to help, a coffee is always welcome ☕",
   "band.cta": "See ways to support",
 
   "page.bot": "ZK Moderation · Free moderation bot for Discord",
@@ -250,7 +250,7 @@ fr: {
   "proj.scripts.desc": "Des scripts pour serveurs RedM avec leur propre interface. La pêche arrive en premier.",
   "proj.scripts.cta": "Voir ce qui arrive", "soon.img": "Images bientôt",
   "band.h": "Vous aimez notre travail ?",
-  "band.p": "Tout est gratuit. Si vous voulez aider, un café est toujours le bienvenu ☕",
+  "band.p": "Le bot est gratuit. Si vous voulez aider, un café est toujours le bienvenu ☕",
   "band.cta": "Voir comment nous soutenir",
 
   "page.bot": "ZK Moderation · Bot de modération gratuit pour Discord",
@@ -358,7 +358,7 @@ es: {
   "proj.scripts.desc": "Scripts para servidores de RedM con interfaz propia. Los primeros son de pesca.",
   "proj.scripts.cta": "Ver lo que viene", "soon.img": "Imágenes próximamente",
   "band.h": "¿Te gusta lo que hacemos?",
-  "band.p": "Todo es gratis. Si quieres ayudar, un café siempre es bienvenido ☕",
+  "band.p": "El bot es gratis. Si quieres ayudar, un café siempre es bienvenido ☕",
   "band.cta": "Ver formas de apoyar",
 
   "page.bot": "ZK Moderation · Bot de moderación gratis para Discord",
@@ -466,7 +466,7 @@ de: {
   "proj.scripts.desc": "Skripte für RedM-Server mit eigener Oberfläche. Den Anfang macht das Angeln.",
   "proj.scripts.cta": "Sehen, was kommt", "soon.img": "Bilder folgen bald",
   "band.h": "Gefällt dir, was wir machen?",
-  "band.p": "Alles ist kostenlos. Wenn du helfen möchtest, ist ein Kaffee immer willkommen ☕",
+  "band.p": "Der Bot ist kostenlos. Wenn du helfen möchtest, ist ein Kaffee immer willkommen ☕",
   "band.cta": "Möglichkeiten zur Unterstützung",
 
   "page.bot": "ZK Moderation · Kostenloser Moderations-Bot für Discord",
