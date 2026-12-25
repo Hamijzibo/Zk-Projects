@@ -15,11 +15,10 @@ Free Discord bots and scripts for RedM servers.
 
 - 🐞 Found a bug? [Open a "Bug" issue](../../issues/new/choose).
 - 💡 Have an idea? [Open a "Suggestion" issue](../../issues/new/choose).
-- 📋 What's next: [ROADMAP.md](ROADMAP.md) · What changed: [CHANGELOG.md](CHANGELOG.md)
 
 ## Support
 
-Everything is free. If you'd like to help pay for the server and development time: https://zkmoddashboard.com/support.html
+Everything is free. If you'd like to help pay for a coffee. : https://zkmoddashboard.com/support.html
 
 ## This repository
 
