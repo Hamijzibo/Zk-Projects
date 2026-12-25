@@ -9,7 +9,7 @@ Free Discord bots and scripts for RedM servers.
 | Project | Status | Links |
 |---|---|---|
 | **ZK Moderation**: a Discord moderation bot with a web dashboard in 5 languages | ✅ Available, free | [Add to Discord](https://discord.com/oauth2/authorize?client_id=1585658337364803646&permissions=2253226012437686&scope=bot+applications.commands) · [Dashboard](https://painel.zkmoddashboard.com) · [Page](https://zkmoddashboard.com/moderation-bot.html) |
-| **Scripts for RedM** | 🛠️ In development | [Roadmap](ROADMAP.md) |
+| **Scripts for RedM** | 🛠️ In development |
 
 ## Help and suggestions
 
