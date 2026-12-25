@@ -1,6 +1,6 @@
 // Configuração da Cloudflare: publica a pasta "site" como site estático
 {
-  "name": "zk-project",
+  "name": "zk-projects",
   "compatibility_date": "2026-12-01",
   "assets": {
     "directory": "./site",
