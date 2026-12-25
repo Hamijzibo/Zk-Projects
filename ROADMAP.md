@@ -14,8 +14,12 @@ Legend: ✅ done · 🛠️ in progress · 🔜 next
 - 🔜 More features based on community suggestions
 
 ## ZK Project website
-- ✅ Website with the bot page, scripts, roadmap, terms and privacy, in 5 languages
+- ✅ Website with the bot page, scripts, roadmap, donations, terms and privacy, in 5 languages
 - 🔜 A dedicated page for each script
 
+## RedM scripts
+- 🛠️ Fishing
+- 🛠️ Fishing nets
+- 🔜 More scripts
 
 Got an idea? [Open a suggestion](../../issues/new/choose).

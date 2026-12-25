@@ -19,7 +19,7 @@ Free Discord bots and scripts for RedM servers.
 
 ## Support
 
-Everything is free. ⋆☕︎ ˖: https://zkmoddashboard.com/support.html
+Everything is free. If you'd like to help pay for the server and development time: https://zkmoddashboard.com/support.html
 
 ## This repository
 
