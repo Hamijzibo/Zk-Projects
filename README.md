@@ -1,32 +1,32 @@
 # ZK Project
 
-Free Discord bots and scripts for RedM servers. · Bots de Discord grátis e scripts para servidores RedM.
+Free Discord bots and scripts for RedM servers.
 
-🌐 **Site:** https://zkmoddashboard.com
+🌐 **Website:** https://zkmoddashboard.com
 
-## Projetos · Projects
+## Projects
 
-| Projeto | Estado | Links |
+| Project | Status | Links |
 |---|---|---|
-| **ZK Moderation** — bot de moderação para Discord, com dashboard na web em 5 línguas | ✅ Disponível, grátis | [Adicionar ao Discord](https://discord.com/oauth2/authorize?client_id=1585658337364803646&permissions=8&scope=bot+applications.commands) · [Dashboard](https://painel.zkmoddashboard.com) · [Página](https://zkmoddashboard.com/moderation-bot.html) |
-| **Scripts para RedM** | 🛠️ Em desenvolvimento | [Roadmap](ROADMAP.md) |
+| **ZK Moderation**: a Discord moderation bot with a web dashboard in 5 languages | ✅ Available, free | [Add to Discord](https://discord.com/oauth2/authorize?client_id=1585658337364803646&permissions=8&scope=bot+applications.commands) · [Dashboard](https://painel.zkmoddashboard.com) · [Page](https://zkmoddashboard.com/moderation-bot.html) |
+| **Scripts for RedM** | 🛠️ In development | [Roadmap](ROADMAP.md) |
 
-## Ajuda e sugestões · Help and suggestions
+## Help and suggestions
 
-- 🐞 Encontraste um erro? [Abre um pedido "Erro"](../../issues/new/choose).
-- 💡 Tens uma ideia? [Abre um pedido "Sugestão"](../../issues/new/choose).
-- 📋 O que vem a seguir: [ROADMAP.md](ROADMAP.md) · O que mudou: [CHANGELOG.md](CHANGELOG.md)
+- 🐞 Found a bug? [Open a "Bug" issue](../../issues/new/choose).
+- 💡 Have an idea? [Open a "Suggestion" issue](../../issues/new/choose).
+- 📋 What's next: [ROADMAP.md](ROADMAP.md) · What changed: [CHANGELOG.md](CHANGELOG.md)
 
-## Apoiar · Support
+## Support
 
-Tudo é grátis. Se quiseres ajudar a pagar o servidor e o tempo de desenvolvimento: https://zkmoddashboard.com/support.html
+Everything is free. ⋆☕︎ ˖: https://zkmoddashboard.com/support.html
 
-## Este repositório · This repository
+## This repository
 
-- `site/` — o site zkmoddashboard.com (HTML, CSS e JS, sem build).
-  - Os links (convite, Discord, doações) mudam-se em `site/assets/site-config.js`.
-  - Os textos nas 5 línguas estão em `site/assets/i18n.js`.
-- O código do bot **não** está aqui (fica num repositório privado).
+- `site/`: the zkmoddashboard.com website (plain HTML, CSS and JS, no build step).
+  - Links (invite, Discord, donations) are set in `site/assets/site-config.js`.
+  - The texts in all 5 languages are in `site/assets/i18n.js`.
+- The bot's source code is **not** here (it lives in a private repository).
 
 ---
-[Termos de utilização](https://zkmoddashboard.com/terms.html) · [Política de privacidade](https://zkmoddashboard.com/privacy.html) · Não afiliado ao Discord nem à Rockstar Games.
+[Terms of service](https://zkmoddashboard.com/terms.html) · [Privacy policy](https://zkmoddashboard.com/privacy.html) · Not affiliated with Discord or Rockstar Games.
