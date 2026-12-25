@@ -1,25 +1,21 @@
 # Roadmap
 
-Legenda: ✅ feito · 🛠️ em curso · 🔜 a seguir
+Legend: ✅ done · 🛠️ in progress · 🔜 next
 
-## ZK Moderation (bot de Discord)
-- ✅ Moderação automática (burlas, spam, menções, convites, links, maiúsculas, palavras proibidas)
-- ✅ Proteções: anti-raid, anti-nuke, verificação com botão
-- ✅ Tickets configuráveis com transcrições e avaliação
-- ✅ Casos, avisos com escalonamento automático, notas da staff
-- ✅ Registos por tipo (canal e/ou webhook)
-- ✅ Dashboard na web em 5 línguas (PT, EN, FR, ES, DE)
-- ✅ Multi-servidor: cada servidor com a sua configuração e os seus dados
-- 🛠️ Verificação do bot no Discord (necessária para passar dos 100 servidores)
-- 🔜 Mais funções conforme as sugestões da comunidade
+## ZK Moderation (Discord bot)
+- ✅ Auto-moderation (scams, spam, mentions, invites, links, capitals, banned words)
+- ✅ Protection: anti-raid, anti-nuke, button verification
+- ✅ Configurable tickets with transcripts and ratings
+- ✅ Cases, warnings with automatic escalation, staff notes
+- ✅ Logs by type (channel and/or webhook)
+- ✅ Web dashboard in 5 languages (PT, EN, FR, ES, DE)
+- ✅ Multi-server: each server has its own settings and its own data
+- 🛠️ Discord bot verification (needed to grow past 100 servers)
+- 🔜 More features based on community suggestions
 
-## Site ZK Project
-- ✅ Site com página do bot, scripts, roadmap, doações, termos e privacidade em 5 línguas
-- 🔜 Páginas próprias para cada script
+## ZK Project website
+- ✅ Website with the bot page, scripts, roadmap, terms and privacy, in 5 languages
+- 🔜 A dedicated page for each script
 
-## Scripts RedM
-- 🛠️ Pesca
-- 🛠️ Redes de pesca
-- 🔜 Mais scripts
 
-Tens uma ideia? [Abre uma sugestão](../../issues/new/choose).
+Got an idea? [Open a suggestion](../../issues/new/choose).
