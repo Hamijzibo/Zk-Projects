@@ -1,6 +1,6 @@
 # ZK Project
 
-Free Discord bots and scripts for RedM servers.
+Free Bot Moderation and scripts for RedM servers.
 
 🌐 **Website:** https://zkmoddashboard.com
 
