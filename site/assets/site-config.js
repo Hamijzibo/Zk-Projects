@@ -27,9 +27,9 @@ window.ZK = {
 
   // Carteiras de cripto: copia o endereço com cuidado. Apaga as linhas que não usares.
   crypto: [
-    { name: "Bitcoin", network: "BTC", address: "" },
-    { name: "Ethereum", network: "ERC-20", address: "" },
+    { name: "Bitcoin", network: "BTC", address: "bc1qx5w8pezyc6httpszjqurlntsgkfny4tfrj0ak9" },
+    { name: "Ethereum", network: "ERC-20", address: "0x05a2a3252573Af613e1EB29658Db2aD3E253CC83" },
     { name: "USDT", network: "TRC-20", address: "" },
-    { name: "Solana", network: "SOL", address: "" },
+    { name: "Solana", network: "SOL", address: "AVGQAJQuD7kgqUMzxqQXx4dtKUyrC74ezXxHVmwBqRAC" },
   ],
 };
