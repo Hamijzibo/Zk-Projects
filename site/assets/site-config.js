@@ -5,7 +5,7 @@
 window.ZK = {
   // Manutenção: põe true para mostrar o aviso de manutenção em todas as páginas.
   // Para veres o site na mesma durante a manutenção, junta ?preview ao endereço (ex.: zkmoddashboard.com/?preview).
-  maintenance: false,
+  maintenance: true,
 
   // Abas escondidas: "bot", "scripts", "roadmap", "support". Para mostrar todas: hide: []
   hide: ["scripts", "roadmap"],
@@ -16,7 +16,7 @@ window.ZK = {
 
   // Os teus links
   store: "",                    // a tua loja Tebex, ex.: "https://zkscripts.tebex.io"
-  discordServer: "https://discord.gg/mrSr2xSJfc",            // convite do teu Discord, ex.: "https://discord.gg/xxxxxxx"
+  discordServer: "https://discord.gg/zxuPZZGAW9",            // convite do teu Discord, ex.: "https://discord.gg/xxxxxxx"
   github: "https://github.com/Hamijzibo/Zk-Projects",                   // ex.: "https://github.com/teu-nome/zk-project"
   contactEmail: "",             // ex.: "contacto@zkmoddashboard.com" (usado nos Termos e na Privacidade)
 
